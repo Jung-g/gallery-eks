@@ -2,7 +2,7 @@
 # Edit at https://www.toptal.com/developers/gitignore?templates=macos,java,python,node,visualstudiocode,intellij+all,eclipse,maven,gradle,nextjs,django,flask
 
 (구)README.md
-.github/modernize
+docs/
 
 ### Django ###
 *.log
